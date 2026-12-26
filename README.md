@@ -4,7 +4,7 @@ A mobile-first grocery catalogue and WhatsApp enquiry/order-list website for:
 
 **UDAY KIRANA & GENERAL STORES**  
 Main Road, Iravendi, Opposite Government School, Sarapaka, Telangana – 507128, India  
-WhatsApp / Phone: **9701492950**
+WhatsApp / Phone: **********
 
 ## Included
 - Responsive premium green-and-cream storefront
